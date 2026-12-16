@@ -18,12 +18,12 @@ const lines = [
   text('F1', 9, 54, 728, 'github.com/Abhishek10440 | linkedin.com/in/abhishek-gupta-932bb53a1'),
 
   text('F2', 13, 54, 694, 'PROFESSIONAL SUMMARY'),
-  text('F1', 10, 54, 676, 'Frontend developer specializing in React.js and responsive, accessible web applications.'),
-  text('F1', 10, 54, 662, 'Experienced with REST APIs, modern UI development, and full-stack project workflows.'),
+  text('F1', 10, 54, 676, 'Frontend developer focused on building responsive, accessible, and performance-driven user interfaces.'),
+  text('F1', 10, 54, 662, 'Experienced in React, Vite, REST APIs, UI implementation, and collaborative full-stack delivery.'),
 
   text('F2', 13, 54, 628, 'TECHNICAL SKILLS'),
   text('F2', 10, 54, 610, 'Frontend:'),
-  text('F1', 10, 112, 610, 'HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS, Bootstrap'),
+  text('F1', 10, 112, 610, 'HTML, CSS, JavaScript, React.js, Vite, Tailwind CSS, Bootstrap'),
   text('F2', 10, 54, 594, 'Backend:'),
   text('F1', 10, 112, 594, 'Node.js, Express.js'),
   text('F2', 10, 54, 578, 'Database:'),
@@ -33,23 +33,21 @@ const lines = [
 
   text('F2', 13, 54, 528, 'PROJECTS'),
   text('F2', 10, 54, 510, 'AI Chat Bot React'),
-  text('F1', 9, 54, 496, 'Conversational chatbot built with React and integrated with AI APIs.'),
-  text('F2', 10, 54, 474, 'E-Commerce Fake API'),
-  text('F1', 9, 54, 460, 'React ecommerce frontend with product listings and cart flows using a REST API.'),
+  text('F1', 9, 54, 496, 'Conversational chatbot experience built with React and AI-driven interactions.'),
+  text('F2', 10, 54, 474, 'E-Commerce UI'),
+  text('F1', 9, 54, 460, 'Responsive product browsing and cart experience using a REST API and modern UI patterns.'),
   text('F2', 10, 54, 438, 'GoDDell Store'),
-  text('F1', 9, 54, 424, 'Retail ecommerce demo featuring product browsing, filtering, and Context API.'),
-  text('F2', 10, 54, 402, 'XAI Healthcare Demonstrator'),
-  text('F1', 9, 54, 388, 'Explainable AI demonstrator for healthcare use cases.'),
-  text('F2', 10, 54, 366, 'Silent Signal'),
-  text('F1', 9, 54, 352, 'Signal processing visualization and demonstration project.'),
+  text('F1', 9, 54, 424, 'Retail storefront demo with filtering, product discovery, and reusable UI components.'),
+  text('F2', 10, 54, 402, 'Healthcare AI Demonstrator'),
+  text('F1', 9, 54, 388, 'Interactive explainable AI experience for healthcare-themed use cases.'),
 
   text('F2', 13, 54, 318, 'EDUCATION'),
   text('F2', 10, 54, 300, 'B.Sc. Computer Science | 2023 - 2026'),
-  text('F1', 10, 54, 284, 'Completed with a focus on web development | CGPA: 7.2'),
+  text('F1', 10, 54, 284, 'Focused on web development, software design, and application building.'),
 
   text('F2', 13, 54, 250, 'ACHIEVEMENTS'),
-  text('F1', 10, 54, 232, '- Built and deployed a production-ready conversational AI chatbot.'),
-  text('F1', 10, 54, 216, '- Published multiple projects on GitHub demonstrating frontend and full-stack skills.'),
+  text('F1', 10, 54, 232, '- Built and launched several polished frontend projects with practical business use cases.'),
+  text('F1', 10, 54, 216, '- Continuously improving skills in React, UI performance, and modern web tooling.'),
 ]
 
 const stream = `${lines.join('\n')}\n`
