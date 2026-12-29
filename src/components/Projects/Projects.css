@@ -1,5 +1,5 @@
 .projects-section {
-  padding: clamp(56px, 7vw, 96px) clamp(14px, 3vw, 44px);
+  padding: clamp(56px, 7vw, 96px) clamp(16px, 4.5vw, 64px);
 }
 
 .projects-header {

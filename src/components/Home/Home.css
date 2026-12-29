@@ -4,7 +4,7 @@
   width: 100%;
   min-height: calc(100vh - 78px);
   align-items: center;
-  padding: clamp(44px, 6vw, 80px) clamp(14px, 3vw, 44px);
+  padding: clamp(44px, 6vw, 80px) clamp(16px, 4.5vw, 64px);
   overflow: hidden;
 }
 
