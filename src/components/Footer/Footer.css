@@ -20,6 +20,10 @@
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 8px;
   color: var(--text-secondary);
   text-decoration: none;
   transition: color 0.18s ease;

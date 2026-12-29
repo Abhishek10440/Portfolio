@@ -2,7 +2,7 @@ import './Experience.css'
 
 const experiences = [
   {
-    role: 'Junior .NET & Web Developer',
+    role: 'Trainee Developer',
     company: 'Cloud Website Solutions (Prerak InfoTech)',
     period: 'Oct 2026 – Present',
     badge: 'Current Role',

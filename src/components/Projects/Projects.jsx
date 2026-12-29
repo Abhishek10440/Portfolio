@@ -6,16 +6,15 @@ const categories = ['All', 'SaaS & Full-Stack', 'AI & ML', 'Client & E-Commerce'
 
 const projects = [
   {
-    title: 'viharSync — SaaS Society Management Platform (Web & Mobile)',
+    title: 'viharSync — SaaS Society Management Platform (Team Project)',
     category: 'SaaS & Full-Stack',
     featured: true,
     description:
-      'Multi-module SaaS platform for residential societies covering automated monthly maintenance billing, member management, expenses, commercial tenant billing, online/offline payment tracking, and instant receipt generation.',
-    tech: ['Next.js', 'React', 'Mobile App', 'Full-Stack SaaS'],
+      'Co-developed multi-module SaaS platform for residential societies covering automated monthly maintenance billing, member management, expenses, commercial tenant billing, online/offline payment tracking, and instant receipt generation.',
+    tech: ['Next.js', 'React', 'Mobile App', 'Full-Stack SaaS', 'Team Project'],
     links: [
       { label: 'Live Site', url: 'https://viharsync.com/', type: 'live' },
-      { label: 'Frontend Repo', url: 'https://github.com/F1V1PROJ/societymanagement-frontend', type: 'github' },
-      { label: 'Mobile Repo', url: 'https://github.com/F1V1PROJ/SocietyManagement-Mobile', type: 'github' },
+      { label: 'GitHub', url: 'https://github.com/F1V1PROJ/societymanagement-frontend', type: 'github' },
     ],
   },
   {
@@ -26,7 +25,7 @@ const projects = [
       'Dual-module emergency safety and digital legacy platform featuring an SOS panic trigger, 3-missed-call native Android detector, live GPS sharing, encrypted legacy vault, and AI safety assistant.',
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'Supabase', 'Capacitor (Android)'],
     links: [
-      { label: 'Live Demo', url: 'https://silent-guard-ten.vercel.app/auth', type: 'live' },
+      { label: 'Live Demo', url: 'https://silent-guard-ten.vercel.app/', type: 'live' },
       { label: 'GitHub', url: 'https://github.com/Abhishek10440/SilentGuard', type: 'github' },
     ],
   },

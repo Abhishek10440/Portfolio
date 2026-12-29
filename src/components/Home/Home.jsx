@@ -47,7 +47,7 @@ const Home = () => {
           <h1 className="hero-name">Abhishek Gupta</h1>
 
           <p className="hero-headline">
-            Full-Stack &amp; .NET Web Developer | Shopify &amp; AI Workflows
+            Trainee Developer — Full-Stack, .NET, Shopify &amp; AI Workflows
           </p>
 
           <div className="hero-typing" aria-live="polite">
@@ -165,7 +165,7 @@ const Home = () => {
             <div className="hero-card-body">
               <div className="snapshot-row">
                 <span className="snapshot-label">Current Role</span>
-                <span className="snapshot-value">Junior .NET &amp; Web Developer</span>
+                <span className="snapshot-value">Trainee Developer</span>
               </div>
               <div className="snapshot-row">
                 <span className="snapshot-label">Client Markets</span>

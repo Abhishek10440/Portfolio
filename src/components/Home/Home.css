@@ -10,8 +10,8 @@
 
 .hero-glow {
   position: absolute;
-  width: 420px;
-  height: 420px;
+  width: min(420px, 88vw);
+  height: min(420px, 88vw);
   border-radius: 50%;
   filter: blur(110px);
   opacity: 0.22;
@@ -35,9 +35,14 @@
   position: relative;
   z-index: 2;
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.85fr);
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
   align-items: center;
-  gap: clamp(32px, 5vw, 64px);
+  gap: clamp(28px, 5vw, 64px);
+}
+
+.lefthome,
+.righthome {
+  min-width: 0;
 }
 
 .lefthome {
@@ -284,7 +289,8 @@
 
 .copy-mini-btn {
   flex-shrink: 0;
-  padding: 5px 11px;
+  min-height: 46px;
+  padding: 8px 13px;
   border: 1px solid var(--border-teal);
   border-radius: 8px;
   background: rgba(94, 234, 212, 0.1);

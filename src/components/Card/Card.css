@@ -136,11 +136,11 @@
 
 .proj-btn {
   display: inline-flex;
-  min-height: 38px;
+  min-height: 44px;
   align-items: center;
   justify-content: center;
   gap: 7px;
-  padding: 7px 13px;
+  padding: 9px 14px;
   border: 1px solid transparent;
   border-radius: 9px;
   font-size: 0.83rem;

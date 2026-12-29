@@ -40,7 +40,7 @@ const Nav = () => {
     }
 
     const handleResize = () => {
-      if (window.innerWidth > 1000) {
+      if (window.innerWidth >= 1024) {
         setIsOpen(false)
       }
     }
