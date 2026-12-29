@@ -4,7 +4,7 @@
   width: 100%;
   min-height: calc(100vh - 78px);
   align-items: center;
-  padding: clamp(54px, 7vw, 88px) clamp(20px, 5vw, 56px);
+  padding: clamp(44px, 6vw, 80px) clamp(14px, 3vw, 44px);
   overflow: hidden;
 }
 
@@ -213,7 +213,7 @@
 
 .hero-card {
   width: 100%;
-  max-width: 440px;
+  max-width: 100%;
   border: 1px solid var(--border);
   border-radius: 18px;
   background: linear-gradient(160deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02));
